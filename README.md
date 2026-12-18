@@ -84,23 +84,29 @@ Nigama Engineering College (2025)
 ## 💼 Experience
 
 **AIML Engineer Intern** — WeIntern (Jun 2026 – Dec 2026, 7 months)  
-Assisted in day-to-day project tasks and deliverables; researched and implemented domain-specific ML/AI skills/tools; collaborated with team members; maintained work quality and deadlines; proactive learning approach.
+- Assisted in day-to-day project tasks and deliverables for ML/AI initiatives  
+- Researched and implemented domain-specific ML/AI skills and tools  
+- Collaborated with team members on model development and optimization  
+- Maintained work quality and deadlines with proactive learning approach  
+- Contributed to end-to-end ML pipeline development and documentation
 
 **Machine Learning Intern** — SaiKet Systems (May–Jun 2026)  
-- Built churn classification pipeline (XGBoost, AUC 0.91) from raw data → model → API; reduced manual scoring effort 80%
-- Engineered 20+ features from transactional data; handled class imbalance with SMOTE + threshold tuning
-- Containerized model with Docker + FastAPI; deployed to internal staging with MLflow tracking
+- Built churn classification pipeline (XGBoost, AUC 0.91) from raw data → model → API; reduced manual scoring effort by 80%  
+- Engineered 20+ features from transactional data; handled class imbalance with SMOTE + threshold tuning  
+- Containerized model with Docker + FastAPI; deployed to internal staging with MLflow tracking  
 - Automated weekly retraining pipeline (Airflow) — cut model drift detection from days to hours
 
 **Data Science Intern** — Cognifyz Technologies (Apr–May 2026)  
-- Delivered 3 EDA projects for client datasets (50K–200K rows); identified revenue leakage patterns worth 12L+ annually
-- Built reusable cleaning modules (Pandas) — standardized missing value handling, outlier capping, datetime parsing across team
-- Created interactive Streamlit dashboards for stakeholder review; replaced static PDF reports
+- Delivered 3 EDA projects for client datasets (50K–200K rows); identified revenue leakage patterns worth ₹12L+ annually  
+- Built reusable cleaning modules (Pandas) — standardized missing value handling, outlier capping, datetime parsing across team  
+- Created interactive Streamlit dashboards for stakeholder review; replaced static PDF reports  
+- Automated data quality checks reducing manual validation effort by 60%
 
 **Data Scientist Intern** — Data Minds Analytics (Nov 2025 – Mar 2026, 5 months)  
-- Processed 100K+ records (Python + SQL); built automated reporting pipeline cutting reporting time 30%
-- Wrote complex SQL (CTEs, window functions) for customer segmentation; improved query performance 25%
-- Designed Power BI dashboards (DAX, 15+ KPIs) adopted by ops team for daily decisions
+- Processed 100K+ records (Python + SQL); built automated reporting pipeline cutting reporting time by 30%  
+- Wrote complex SQL (CTEs, window functions) for customer segmentation; improved query performance by 25%  
+- Designed Power BI dashboards (DAX, 15+ KPIs) adopted by ops team for daily decisions  
+- Built ETL workflows reducing data latency from hours to minutes
 
 ---
 

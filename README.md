@@ -29,6 +29,7 @@ Electrical Engineering grad (2025) pivoting full-time into Data Science. 4 inter
 
 | Project | Description | Tech Stack | Link |
 |---------|-------------|------------|------|
+| **AI Financial Document SaaS** | Production-ready full-stack AI platform for financial document extraction (invoices, receipts). FastAPI backend + modern frontend + Docker. | Python, FastAPI, Docker, CI/CD | [Repo](https://github.com/vinaykumarpuli005/ai-financial-docs-saas) |
 | **Credit Card Fraud Detection** | End-to-end ML/DL pipeline with ensemble methods (XGBoost, LightGBM) + deep learning (TabNet, Autoencoders) for real-time fraud scoring. 95%+ accuracy. | Python, PyTorch, TensorFlow, XGBoost, FastAPI, Docker, Streamlit | [Repo](https://github.com/vinaykumarpuli005/credit-card-fraud-detection-ml-dl) |
 | **GenAI Banking Document Assistant** | Production RAG system with FAISS vector search, FastAPI backend, Streamlit frontend. Intelligent document querying with conversation memory. | OpenAI, FAISS, FastAPI, Streamlit, Docker, GitHub Actions | [Repo](https://github.com/vinaykumarpuli005/genai-banking-document-assistant) |
 | **AI-Powered Banking Customer Analytics** | Comprehensive analytics platform with ML/DL models for churn prediction, risk modeling. Streamlit + Power BI dashboards. | Python, SQL Server, Scikit-learn, Streamlit, Power BI | [Repo](https://github.com/vinaykumarpuli005/AI-Powered-Banking-Customer-Analytics-System) |

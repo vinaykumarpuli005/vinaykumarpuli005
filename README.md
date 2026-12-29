@@ -13,6 +13,7 @@
 
 I build end-to-end data science solutions — from messy data to deployed models.  
 **Recent work:**
+- AI Financial Document SaaS (FastAPI + Docker + CI/CD, full-stack ML platform)
 - Customer churn prediction (XGBoost, AUC 0.91, deployed via FastAPI + Docker)
 - Sales forecasting pipeline (Time series, 100K+ records, automated retraining)
 - Credit risk scoring (Logistic Regression, SHAP explainability, Power BI dashboard)
